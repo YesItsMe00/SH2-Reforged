@@ -48,8 +48,8 @@ SH2 Reforged is not code-signed. [Getting started](GETTING-STARTED.md#windows-wa
 
 Windows shows a firewall prompt the first time you host a local network game, and may show one the first time you use online play (SH2 Reforged installs per user without asking for administrator rights, so it does not add a firewall rule during install).
 
-- **As the host:** choose **Allow** (for private/home networks) so other computers on your network can find and join your match. If you clicked **Cancel**, Windows blocks incoming connections to your game — other computers cannot join until you allow `SH2 Reforged.exe` under **Windows Security → Firewall & network protection → Allow an app through firewall**.
-- **As a joiner:** if you clicked **Cancel**, your LAN game list stays empty (discovery replies are blocked), but you can still join directly by typing the host's IP address into the **IP Address** bar.
+- **As the host:** choose **Allow** (for private/home networks) so other computers on your network can join your match. If you clicked **Cancel**, Windows blocks incoming connections to your game — other computers cannot join until you allow `SH2 Reforged.exe` under **Windows Security → Firewall & network protection → Allow an app through firewall**.
+- **As a joiner:** join by typing the host's IP address into the **IP Address** bar (the Local Network tab does not list games). Windows normally does not ask a joiner about the firewall; if the host leaves and Windows prompts you during host migration, choose **Allow** so the other players can reconnect to you as the new host.
 
 ## How do I change the language?
 
