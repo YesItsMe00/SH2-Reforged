@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a new feature, quality-of-life improvement, or modding capability.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing your idea. Check `Docs/CHANGES.md` and `Docs/FAQ.md` first to see what is already in SH2 Reforged.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What you would like to see
+      description: Describe the feature or improvement clearly from a player's or modder's perspective.
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why it would be useful
+      description: Explain the problem it solves or how it improves the experience.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional details (optional)
+      description: Mockups, examples, or notes on how it should fit with the classic interface.
+    validations:
+      required: false

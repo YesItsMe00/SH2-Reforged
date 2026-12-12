@@ -1,0 +1,52 @@
+# What is different in SH2 Reforged
+
+Everything SH2 Reforged changes or adds to Stronghold 2 (2005) in version 1.0.0.
+
+## Engine & look
+
+- **Frame-rate-independent simulation:** Game speed runs at Stronghold 2's fixed rate while rendering smooths motion between steps at any refresh rate.
+- **Display & languages:** Any screen resolution (windowed or full screen), configurable Interface Size, screen-synced or uncapped frame rate, locally upscaled interface art, and all 8 Steam Edition languages *(SH2 Reforged's added text is in English for now)*.
+- **Multi-core simulation:** Pathfinding and enemy searches run across multiple CPU cores with identical results on every PC.
+- **Updated visuals:** 3D grass clumps *(flat on Low graphics)*, new water and fire effects, and visible progress on building sites.
+- **Video & benchmark:** Built-in `.bik` video playback *(damaged videos skip instead of crashing)*, automatic first-start graphics detection, and a benchmark in **Options → Settings → Detail**.
+
+## Classic fixes & gameplay
+
+- **Classic saves & bug fixes:** Load old Stronghold 2 saves one-way from **Load → From Stronghold 2** *(leaving originals untouched)*, with fixes to classic rule bugs built in.
+- **Siege tower boarding:** Right-click a friendly siege tower to board archers or crossbowmen *(15 small, 20 large)* so they fire while it rolls and after it docks. Computer lords use this too.
+- **Hurt lord recovery:** An injured lord walks to an apothecary when no enemy is near, or when sent from his keep's panel.
+- **Jousting bets:** Wager 50, 100, or 500 gold on a knight at the joust.
+- **Lord's Look, coat of arms & colours:** Your lord can look like Matthew Steele or any of the classic lords in Kingmaker and multiplayer, with a custom coat of arms and 10 preset colours or a full colour wheel.
+
+## Kingmaker & optional rules
+
+- **Larger battles:** Up to 32 lords and 8 teams *(with shields for Teams 5–8)* on square or rectangular editor maps up to 1,024×1,024 tiles *(16 GB RAM recommended for 1,024-tile matches)*.
+- **No hovel limit & Army Limit:** No hovel limit; Army Limit defaults to **No Limit**, with **Original**, 100, 200, 300, 500, or 1,000 under **Advanced Options → War**.
+- **Peace Time & starting keeps:** Optional Peace Time *(up to 120 minutes)* and a choice of four keeps *(Manor House, Small, Strong, or Royal Keep)*.
+- **Chosen Starting Army:** Pick starting troops within a configurable gold, honour, and unit budget *(up to 5,000 starting men across all players)* instead of the classic rank army.
+- **Optional Match Rules *(off by default)*:** Lord's Death Only, Spoils to the Victor *(with configurable Victor's Share)*, Siege Camps on Own Land, Lords Dig Tunnels, Ballistas Fire on Their Own, Thieves Through Gates, One-Tile Moats, Apothecaries Heal, No Fires, Weapons from Villages, Build Beyond Your Estates, and Monks That Heal *(also available in Free Build)*.
+- **Castle Life & Estate Events *(off by default)*:** **No Rats**, **No Sewage**, and **No Crime** disable each pest and hide its pest-only buildings for players and AI *(Guard Post stays under No Crime)*; 22 individually toggleable Estate Events in Kingmaker, Free Build, and multiplayer *(story maps keep their own)*.
+
+## Interface & quality of life
+
+- **Allies desk:** Available outside story campaigns — allied lord favour *(Bitter to Devoted)*, sending goods, asking allies for goods or gold, single barters of goods or gold, repeating barters of goods *(paused if either side runs short)*, answering requests, and stopping Carter Post routes.
+- **Market panel:** Dedicated panel for buying and selling in lots of 5, 25, or 100 *(holding a button repeats)*, plus automatic trade *(buy up to / sell over; hold Shift for steps of 50 instead of 5)*.
+- **Spectator mode:** Watch a Kingmaker match from the start or after defeat, view live standings, follow any lord, run up to 500 speed solo, or take over a castle *(Take This Castle)*.
+- **Rewind & replays:** Rewind up to 10 minutes in single player *(default 5, configurable in Options)* or 30 seconds in co-op multiplayer *(Off, By Vote, or Host Only)*; watch and share replays from the **Load** page.
+- **Autosaves, speed & camera:** Automatic rolling saves plus checkpoints when goals finish or waves arrive; Game Speed 10–150 *(up to 500 solo spectating)*; camera zoom out to 300 m; exit confirmation mid-match.
+
+## Multiplayer (early)
+
+- **Modes & connectivity:** Host or join Kingmaker and Siege *(up to 4v4, including Budget Siege with prep time, reinforcements, and a time limit)* over LAN or online by invite code *(Epic Online Services relay, no Epic account required)*, with computer lords.
+- **Lobby & match controls:** Host sets rules, can kick players, and controls who may pause; automatic host migration if the host drops; channel chat, taunts, in-game chat strip, spectating, and host map transfer.
+- **Saving matches:** Kingmaker matches can be saved and resumed later *(computer lords hold castles of absent players)*; Siege matches do not save.
+
+## Map Editor (early)
+
+- **Sizes & terrain:** Square and rectangular maps from 32 to 1,024 tiles each way, up to 32 castles, and brushes for height, ground paint, nature, estates, water, natural hills, forest fill, and line-drawn roads and rivers.
+- **Buildings, scenarios & symmetry:** Place buildings, troops, missions, starting goods, War/Peace event timelines, and Siege setups; copy/paste stamps and 2- or 4-way mirror.
+- **Checks & safety:** **Check the map** *(lists blockers and jumps to them)*, **Test play**, playing from a blank map, and full undo/redo. Maps save inside your user folder's `maps` folder.
+
+## Bug reports
+
+- Press **Ctrl+M** in the main menu or during a game *(or click **Report a Bug** in Options)* to save a private diagnostic zip on your desktop: [Getting started](GETTING-STARTED.md#reporting-a-problem).
