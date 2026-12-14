@@ -8,9 +8,9 @@ To play, you need **64-bit Windows** and **[Stronghold 2: Steam Edition](https:/
 
 Grab the latest release from **[Releases](https://github.com/YesItsMe00/SH2-Reforged/releases/latest)**:
 
-- **`SH2-Reforged-1.0.1-setup.exe`** — Windows installer (recommended): installs the game, adds a Start menu shortcut and uninstaller, and prepares the first-start cache.
-- **`SH2-Reforged-1.0.1.zip`** — portable archive: unpack anywhere and run `SH2 Reforged.exe`.
-- **`SH2-Reforged-1.0.1-SHA256.txt`** — SHA-256 checksums for verifying your download.
+- **`SH2-Reforged-1.0.2-setup.exe`** — Windows installer (recommended): installs the game, adds a Start menu shortcut and uninstaller, and prepares the first-start cache.
+- **`SH2-Reforged-1.0.2.zip`** — portable archive: unpack anywhere and run `SH2 Reforged.exe`.
+- **`SH2-Reforged-1.0.2-SHA256.txt`** — SHA-256 checksums for verifying your download.
 
 Because SH2 Reforged is published anonymously and is not code-signed, Windows SmartScreen will show an unrecognised-app warning on first run. Read **[Getting started — Windows warnings](Docs/GETTING-STARTED.md#windows-warnings)** before running the installer or game.
 
