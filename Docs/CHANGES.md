@@ -1,6 +1,6 @@
 # What is different in SH2 Reforged
 
-Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for version 1.0.2.
+Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for version 1.0.3.
 
 ## Engine & look
 
@@ -35,7 +35,7 @@ Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for vers
 - **Controls & previews:** Bind **Mouse 4** and **Mouse 5** in **Settings → Keys**, rotate buildings and wall tippers with the mouse wheel while placing, and preview farm fields and orchard trees before placement.
 - **Spectator mode:** Watch a Kingmaker match from the start or after defeat, view live standings, follow any lord, run up to 500 speed solo, or take over a castle *(Take This Castle)*.
 - **Rewind & replays:** Rewind up to 10 minutes in single player *(default 5, configurable in Options)* or 30 seconds in co-op multiplayer *(Off, By Vote, or Host Only)*; watch and share replays from the **Load** page.
-- **Autosaves, speed & camera:** Automatic rolling saves plus checkpoints when goals finish or waves arrive; Game Speed 10–150 *(up to 500 solo spectating)*; camera zoom out to 300 m; exit confirmation mid-match.
+- **Autosaves, speed & camera:** Automatic rolling saves plus checkpoints when goals finish or waves arrive; Game Speed 10–150 *(up to 500 solo spectating)*; camera zoom out to 300 m *(hold **Shift + mouse wheel** for 2× faster zoom)*, free 2-axis middle-mouse drag tilt *(22°–90°, double-click middle button to return to 36°)*, and ridge-clearing camera flights; exit confirmation mid-match.
 
 ## Multiplayer (early)
 
@@ -47,7 +47,7 @@ Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for vers
 
 - **Sizes & terrain:** Square and rectangular maps from 32 to 1,024 tiles each way, up to 32 castles, and brushes for height, ground paint, nature, estates, water, natural hills, forest fill, and line-drawn roads and rivers.
 - **Buildings, scenarios & symmetry:** Place buildings, troops, missions, starting goods, War/Peace event timelines, and Siege setups; copy/paste stamps and 2- or 4-way mirror.
-- **Checks & safety:** **Check the map** *(lists blockers and jumps to them)*, **Test play**, playing from a blank map, and full undo/redo. Maps save inside your user folder's `maps` folder.
+- **Live Play, checks & safety:** Unified in-editor **Play** *(with Stronghold 2-styled Play bar, taking over any castle, live authoring, **Live events...**, **Save live state**, **Edit from here**, **Test as player**, and smooth Play/Reset cross-fades)*, living idle animations while editing, live flowing waterfalls, **Check the map** *(lists blockers and jumps to them)*, playing from a blank map, and full undo/redo. Maps save inside your user folder's `maps` folder.
 
 ## 1.0.1
 
@@ -62,6 +62,13 @@ Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for vers
 - **Gameplay & rules:** Single-player orders issued while paused *(building, walls, Market trades, taxes, recruitment, and troop commands)* now take effect immediately *(recruits walk out, deleted buildings clear, and the stopped-building sign appears once you unpause)*; buildings can now be placed right beside an apple orchard on all four sides *(two sides refused them before)* and rebuilt where they stood next to an orchard; allied weapon carts now reach walled allies via every armoury or a reachable outer stockpile, open gatehouse, or keep *(returning cargo with a notice if sealed)*; allied lords no longer ask for goods you cannot send or supply *(unless you already hold enough)*; **Build Beyond Your Estates** allows buildings across interior estate borders *(clear of enemy keeps; outer map edges stay blocked)* and lets outer towers and walls take mangonels, ballistas, braziers, stone piles, and tippers.
 - **Controls, UI & editor:** Clicking buttons along the screen's edge *(Menu, Rank, the reports book, the corner map, and more)* no longer scrolls the map, Menu and Rank click areas fit their buttons tightly, and the very edge still scrolls *(including the right edge of a windowed game)*; multi-monitor Windows cursor confinement holds reliably across overlays, window moves/resizes, and focus changes *(releasing cleanly on pause, menus, or Alt+Tab)*; the Map Editor's Forest drag tool previews its planted oval in the placement grid and tower/wall equipment displays an elevated placement pad on tower tops and battlements; plain tall round and square tower buttons show bare stone battlements instead of hoardings *(icon cache refreshes automatically)*; right-clicking closes the popularity/reports book outside tutorial locks; fixed wall placement ghosts occasionally staying hidden after leaving the map edge or Map Editor.
 - **Multiplayer & Kingmaker:** Hosts can customise any computer lord's coat of arms and livery colour in Kingmaker *(with colours already taken or too close to a player's colour marked, plus one-click default restore)*; multiplayer lobbies show each map's origin mark *(Steam Workshop badge, custom diamond, or built-in)*, tile size, castle count, and a **View on Steam Workshop** button for Workshop maps; fixed a race where two players joining at the same moment could share a seat and leave one unable to start; multiplayer joiners pre-warm built-in map previews immediately, avoid local custom maps shadowing them, and retry transient reads.
+
+## 1.0.3
+
+- **Camera & controls:** Free 2-axis middle-mouse drag rotation and tilt *(22°–90°, plus **Page Up / Page Down**)* in live play and the Map Editor, with middle double-click smoothly returning to 36° *(loaded games open at 36°; `Alt+number` bookmarks keep their tilt; replays keep their own free view with the same calmer drag-tilt speed)*; **Shift + mouse wheel** zooms twice as fast; camera flights *(Architect's View, castle views, and jumps)* glide smoothly over ridges without jolting upward or dipping into terrain *(fixes #1)*; exact tile-by-tile terrain/wall/tower ray picking eliminates low-tilt and 300 m zoom click misses on cliff lips; multiplayer double-click reset places no stray ally marker, and **Settings → Keys** renames the ally marker to **Middle click** alongside three read-only camera mouse rows.
+- **Map Editor — live Play, Play bar & waterfalls:** Unified in-editor **Play** (`Alt+H`) and **Test as player** on a Stronghold 2-styled Play bar *(parchment menus, burgundy-and-gold plates, stable menu opening, automatic hide during briefings, held castle names, **Applying live state...** during **Edit from here**, camera restored on Reset and after **Test as player**, clean seatless watch with no false defeat, and alert banners clearing the editor bar)*, live authoring and **Live events...**, smooth Play/Reset cross-fades, and staggered idle animations while editing; painted waterfalls now appear and flow immediately with undo/redo, clear placement refusal messages, and plunge-pool spray gated to waterfalls landing in water.
+- **Performance & memory:** ~8% faster late-game simulation steps on 32-lord maps and ~24% faster steps in 2,000-soldier battles; memory stays flat across repeated large matches and 32-lord 1,024-tile Play/Reset rounds, with a redundant start-of-game corner-map redraw removed.
+- **Gameplay, visuals & interface:** Allied weapon carts keep their route across temporarily closed gatehouses and resume once opened, with one unified blocked-cart notice for own, allied, and incoming trade carts; fixed sloped wall-foundation lighting; fixed non-English multiplayer speed-cap notices.
 
 ## Bug reports
 
