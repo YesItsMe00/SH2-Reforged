@@ -10,7 +10,7 @@ body:
     id: version
     attributes:
       label: SH2 Reforged version
-      description: For example, 1.0.2 (also shown in report.txt inside your Ctrl+M zip).
+      description: For example, 1.1.0 (also shown in report.txt inside your Ctrl+M zip).
     validations:
       required: false
   - type: textarea

@@ -12,7 +12,7 @@ No. It finds your Steam folder and only reads from it. What it converts goes int
 
 Yes. Open **Load** from the main menu and look under **From Stronghold 2**: it lists the saves in `Documents\Stronghold 2\Saves`. Loading one leaves it as it is; saving writes a save of SH2 Reforged's own, so the import goes one way.
 
-## What can I play in 1.0.3?
+## What can I play in 1.1?
 
 The full Stronghold 2 game: the **War** and **Peace** campaigns, the **Tutorial**, all 19 **Historical Sieges**, the **Conquest Trail**, **Kingmaker**, **Free Build**, custom `.s2m` maps, plus early **Multiplayer** (LAN and Online by invite code) and the **Map Editor**. See [CHANGES.md](CHANGES.md) for everything SH2 Reforged adds and changes.
 

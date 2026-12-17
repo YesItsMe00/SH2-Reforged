@@ -1,6 +1,6 @@
 # What is different in SH2 Reforged
 
-Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for version 1.0.3.
+Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for version 1.1.0.
 
 ## Engine & look
 
@@ -14,7 +14,7 @@ Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for vers
 
 - **Classic saves & bug fixes:** Load old Stronghold 2 saves one-way from **Load → From Stronghold 2** *(leaving originals untouched)*, with fixes to classic rule bugs built in — including the Hawk building an armoury when his castle plan has none, and both the King's and the Hawk's pole turners making spears as well as pikes so both lords build armies and lay siege in Kingmaker.
 - **Steam Workshop maps & castles:** Maps (`.s2m`) and Siege castles (`.s2c`) you subscribe to on the Steam Workshop appear automatically on the Kingmaker, Free Build, Custom, Siege, and Map Editor lists with a Workshop mark *(without modifying your Steam folder)*, and played classic and Workshop maps are cached locally so saves keep loading if a map is updated or unsubscribed.
-- **Siege tower boarding:** Right-click a friendly siege tower to board archers or crossbowmen *(15 small, 20 large)* so they fire while it rolls and after it docks. Computer lords use this too.
+- **Siege tower boarding:** Right-click a friendly siege tower to board foot soldiers *(except laddermen, engineers, and thieves; no horsemen; 15 small, 20 large)* — ranged troops fire while rolling and docked, while melee troops climb out onto the enemy wall on docking. Computer lords board mixed squads too.
 - **Hurt lord recovery:** An injured lord walks to an apothecary when no enemy is near, or when sent from his keep's panel.
 - **Jousting bets:** Wager 50, 100, or 500 gold on a knight at the joust.
 - **Lord's Look, coat of arms & colours:** Your lord can look like Matthew Steele or any of the classic lords in Kingmaker and multiplayer, with a custom coat of arms and 10 preset colours or a full colour wheel.
@@ -23,7 +23,7 @@ Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for vers
 
 - **Larger battles:** Up to 32 lords and 8 teams *(with shields for Teams 5–8)* on square or rectangular editor maps up to 1,024×1,024 tiles *(16 GB RAM recommended for 1,024-tile matches)*.
 - **No hovel limit & Army Limit:** No hovel limit; Army Limit defaults to **No Limit**, with **Original**, 100, 200, 300, 500, or 1,000 under **Advanced Options → War**.
-- **Peace Time & starting keeps:** Optional Peace Time *(up to 120 minutes)* and a choice of four keeps *(Manor House, Small, Strong, or Royal Keep)*.
+- **Peace Time & starting keeps:** Optional Peace Time *(up to 120 minutes; orders into a non-ally lord's estate are refused while active, keeping own, allied, and neutral land open)* and a choice of four keeps *(Manor House, Small, Strong, or Royal Keep)*.
 - **Chosen Starting Army:** Pick starting troops within a configurable gold, honour, and unit budget *(up to 5,000 starting men across all players)* instead of the classic rank army.
 - **Optional Match Rules *(off / Classic by default)*:** Stockpile Placement *(Classic, Anywhere, or No Leapfrog)*, Lord's Death Only, Spoils to the Victor *(with configurable Victor's Share)*, Siege Camps on Own Land, Lords Dig Tunnels, Ballistas Fire on Their Own, Thieves Through Gates, One-Tile Moats, Apothecaries Heal, No Fires, Weapons from Villages, Build Beyond Your Estates, and Monks That Heal *(also available in Free Build)*.
 - **Castle Life & Estate Events *(off by default)*:** **No Rats**, **No Sewage**, and **No Crime** disable each pest and hide its pest-only buildings for players and AI *(Guard Post stays under No Crime)*; 22 individually toggleable Estate Events in Kingmaker, Free Build, and multiplayer *(story maps keep their own)*.
@@ -39,7 +39,7 @@ Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for vers
 
 ## Multiplayer (early)
 
-- **Modes & connectivity:** Host or join Kingmaker and Siege *(up to 4v4, including Budget Siege with prep time, reinforcements, and a time limit)* over LAN or online by invite code *(Epic Online Services relay, no Epic account required)*, with computer lords and live in-game ping.
+- **Modes & connectivity:** Host or join Kingmaker and Siege *(up to 4v4, including Budget Siege with prep time, reinforcements, and a time limit)* over LAN or online by invite code *(choose **Relay** to keep IPs hidden or **Direct P2P** for lower ping with automatic relay fallback; no Epic account required)*, with computer lords and live in-game ping.
 - **Lobby & match controls:** Host sets rules, can kick players, and controls who may pause; automatic host migration if the host drops; channel chat, taunts, in-game chat strip, spectating, and automatic host map transfer *(custom, classic, and Steam Workshop maps)*.
 - **Saving matches:** Kingmaker matches can be saved and resumed later *(computer lords hold castles of absent players)*; Siege matches do not save.
 
@@ -69,6 +69,13 @@ Everything SH2 Reforged changes or adds to Stronghold 2 (2005), updated for vers
 - **Map Editor — live Play, Play bar & waterfalls:** Unified in-editor **Play** (`Alt+H`) and **Test as player** on a Stronghold 2-styled Play bar *(parchment menus, burgundy-and-gold plates, stable menu opening, automatic hide during briefings, held castle names, **Applying live state...** during **Edit from here**, camera restored on Reset and after **Test as player**, clean seatless watch with no false defeat, and alert banners clearing the editor bar)*, live authoring and **Live events...**, smooth Play/Reset cross-fades, and staggered idle animations while editing; painted waterfalls now appear and flow immediately with undo/redo, clear placement refusal messages, and plunge-pool spray gated to waterfalls landing in water.
 - **Performance & memory:** ~8% faster late-game simulation steps on 32-lord maps and ~24% faster steps in 2,000-soldier battles; memory stays flat across repeated large matches and 32-lord 1,024-tile Play/Reset rounds, with a redundant start-of-game corner-map redraw removed.
 - **Gameplay, visuals & interface:** Allied weapon carts keep their route across temporarily closed gatehouses and resume once opened, with one unified blocked-cart notice for own, allied, and incoming trade carts; fixed sloped wall-foundation lighting; fixed non-English multiplayer speed-cap notices.
+
+## 1.1.0
+
+- **Gameplay & combat fixes:** Foot soldiers *(except laddermen, engineers, and thieves; no horsemen)* can now ride siege towers, with ranged troops firing from the roof and melee troops climbing onto enemy walls on docking *(computer lords board mixed squads too)*; Peace Time refuses orders into a non-ally lord's estate *(own, allied, and neutral land stay open)*; plague no longer kills lords on one random roll and plays a clear notice if a lord dies of plague; burning logs hitting walls or towers land cleanly at ground level; thrown stones striking an attached wall knock down only men on that walk-connected surface instead of flinging archers off taller towers or keeps; people on foot can no longer stand on water or young trees and move automatically to the nearest dry ground *(or drown if surrounded by water)* when a drawbridge rises or a moat is dug beneath them; knights knocked airborne no longer teleport onto distant horses and remount cleanly once back beside them; soldiers refuse attack orders on indestructible buildings and re-plan interrupted walks; deleting buildings in held villages or second estates refunds half their cost to the estate that paid; automatic market trade limits clear cleanly on new missions and handovers; Kingmaker fight music stays playing through battles; and restarts/rewinds clear effects, signs, ambient sound, and dug building ground cleanly.
+- **Multiplayer:** Online hosts can choose between **Relay** *(default, keeping player IPs hidden)* and **Direct P2P (lower ping)** *(with automatic relay fallback)*, with a **Connection** column in the Online lobby and a confirmation prompt before joining a Direct P2P room; guests now see their own castle's enclosed-keep status instead of the host's.
+- **Performance, loading & memory:** Major late-game speedup on large 32-lord maps through faster pathfinding, reachability, building-placement searches, snapshot updates, and AI clan layout; fixed severe periodic stalls when **Lords Dig Tunnels** is enabled and computer lords search repeatedly for unreachable underground targets; heavy map preparation now runs off the main thread for smoother loading; fast-forward caps per-frame simulation catch-up; and lower steady-state memory allocations reduce GC hitches across long matches.
+- **Map Editor & interface:** Estate Ownership corner maps leave open water *(seas, rivers, and moats)* untinted while keeping marsh tinted and updating live when moats change; Map Editor Surf waves can be placed, saved, and seen animating live; the fern/grass brush paints at a steady pace while held; the Play bar stays pinned when the Creator menu opens; blocked building footprints outline clearly even behind keeps or tall walls; and Free Build and Custom Scenario map lists now scroll cleanly *(fixes #3)*.
 
 ## Bug reports
 

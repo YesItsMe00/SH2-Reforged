@@ -27,7 +27,7 @@ SH2 Reforged is published anonymously, and a Windows code-signing certificate ne
 - **Checking the file:** every release page lists the SHA-256 checksum of the installer and of the zip. In PowerShell, `Get-FileHash` gives the checksum of your download, to compare with the release page's line:
 
   ```powershell
-  Get-FileHash .\SH2-Reforged-1.0.3-setup.exe -Algorithm SHA256
+  Get-FileHash .\SH2-Reforged-1.1.0-setup.exe -Algorithm SHA256
   ```
 
 ## Updating
