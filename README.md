@@ -8,9 +8,9 @@ To play, you need **64-bit Windows** and **[Stronghold 2: Steam Edition](https:/
 
 Grab the latest release from **[Releases](https://github.com/YesItsMe00/SH2-Reforged/releases/latest)**:
 
-- **`SH2-Reforged-1.1.0-setup.exe`** — Windows installer (recommended): installs the game, adds a Start menu shortcut and uninstaller, and prepares the first-start cache.
-- **`SH2-Reforged-1.1.0.zip`** — portable archive: unpack anywhere and run `SH2 Reforged.exe`.
-- **`SH2-Reforged-1.1.0-SHA256.txt`** — SHA-256 checksums for verifying your download.
+- **`SH2-Reforged-1.2.0-setup.exe`** — Windows installer (recommended): installs the game, adds a Start menu shortcut and uninstaller, and prepares the first-start cache.
+- **`SH2-Reforged-1.2.0.zip`** — portable archive: unpack anywhere and run `SH2 Reforged.exe`.
+- **`SH2-Reforged-1.2.0-SHA256.txt`** — SHA-256 checksums for verifying your download.
 
 Because SH2 Reforged is published anonymously and is not code-signed, Windows SmartScreen will show an unrecognised-app warning on first run. Read **[Getting started — Windows warnings](Docs/GETTING-STARTED.md#windows-warnings)** before running the installer or game.
 
@@ -20,14 +20,16 @@ Because SH2 Reforged is published anonymously and is not code-signed, Windows Sm
 - **The full classic game:** Both campaigns, Tutorial, all 19 Historical Sieges, Conquest Trail, Kingmaker, Free Build, custom maps, and old Stronghold 2 saves.
 - **More in Kingmaker:** Up to 32 lords and 8 teams on maps up to 1,024×1,024 tiles, optional rules, Spectator mode, Rewind, and automatic saves.
 - **Multiplayer & Map Editor *(early)*:** LAN and online play by invite code (no Epic account required) with computer lords, plus a built-in Map Editor.
+- **Modding:** Folder-based mods (`Options → Mods`) with custom buildings, units, goods, deposits and worker chains, factions, combat effects and abilities, sandboxed Luau scripting, custom UI panels, bundled campaigns/maps/biomes/`.glb` models, and multiplayer mod sync.
 
 Full list of changes: **[Docs/CHANGES.md](Docs/CHANGES.md)**.
 
 ## Help and bug reports
 
 - **Install guide & troubleshooting:** [Docs/GETTING-STARTED.md](Docs/GETTING-STARTED.md)
+- **Modding guide:** [Docs/MODDING.md](Docs/MODDING.md)
 - **Common questions:** [Docs/FAQ.md](Docs/FAQ.md)
-- **Report a bug:** Press **Ctrl+M** in the main menu or during a match (or click **Report a Bug** in Options) to save a private diagnostic zip on your desktop (Windows user name and computer name stripped automatically; nothing is uploaded on its own), then attach it to a report on **[Issues](https://github.com/YesItsMe00/SH2-Reforged/issues)**.
+- **Report a bug:** Press **Ctrl+M** in the main menu or during a match (or click **Report a Bug** on the **Options → Settings** page) to save a private diagnostic zip on your Desktop (or your reports folder if the Desktop cannot be written; Windows user name and computer name stripped automatically; nothing is uploaded on its own), then attach it to a report on **[Issues](https://github.com/YesItsMe00/SH2-Reforged/issues)**.
 
 ## People
 

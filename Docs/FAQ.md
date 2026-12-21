@@ -12,9 +12,9 @@ No. It finds your Steam folder and only reads from it. What it converts goes int
 
 Yes. Open **Load** from the main menu and look under **From Stronghold 2**: it lists the saves in `Documents\Stronghold 2\Saves`. Loading one leaves it as it is; saving writes a save of SH2 Reforged's own, so the import goes one way.
 
-## What can I play in 1.1?
+## What can I play in 1.2?
 
-The full Stronghold 2 game: the **War** and **Peace** campaigns, the **Tutorial**, all 19 **Historical Sieges**, the **Conquest Trail**, **Kingmaker**, **Free Build**, custom `.s2m` maps, plus early **Multiplayer** (LAN and Online by invite code) and the **Map Editor**. See [CHANGES.md](CHANGES.md) for everything SH2 Reforged adds and changes.
+The full Stronghold 2 game: the **War** and **Peace** campaigns, the **Tutorial**, all 19 **Historical Sieges**, the **Conquest Trail**, **Kingmaker**, **Free Build**, custom `.s2m` maps, **Modding** (`Options → Mods`), plus early **Multiplayer** (LAN and Online by invite code) and the **Map Editor**. See [CHANGES.md](CHANGES.md) for everything SH2 Reforged adds and changes.
 
 ## Where are saves and settings stored?
 
@@ -22,7 +22,7 @@ In `%LOCALAPPDATA%\SH2 Reforged`, or in the folder you pass with `--user-folder`
 
 ## Does SH2 Reforged connect to the internet on its own?
 
-Once a day on the main menu it makes a single HTTPS GET request to `https://api.github.com/repos/YesItsMe00/SH2-Reforged/releases/latest` to compare version numbers and show a small notice if a newer build exists. It sends no personal data, account details or telemetry, never downloads or installs files on its own, and continues quietly offline or if the page is unreachable. Online multiplayer connects to Epic Online Services (relayed only, no Epic account required) only after you open the Multiplayer screen's Online tab and accept the one-time notice.
+Once a day on the main menu it makes a single HTTPS GET request to `https://api.github.com/repos/YesItsMe00/SH2-Reforged/releases/latest` to compare version numbers and show a small notice if a newer build exists. It sends no personal data, account details or telemetry, never downloads or installs files on its own, and continues quietly offline or if the page is unreachable. Online multiplayer connects to Epic Online Services (Relay by default, keeping every player's IP hidden; a host can choose Direct P2P for lower ping, and joining such a room asks you first; no Epic account required) only after you open the Multiplayer screen's Online tab and accept the one-time notice.
 
 ## How do I remove SH2 Reforged, and what stays behind?
 
@@ -38,7 +38,7 @@ Your Stronghold 2 folder was never changed.
 
 ## Does SH2 Reforged support mods?
 
-Mod support (including scripting) is planned for after 1.0.
+Yes. Open **Options → Mods** to manage folder-based mods under `%LOCALAPPDATA%\SH2 Reforged\Mods`, run **Validate**, or click **Export Reference** for a starter example. Mods can edit or add buildings, units, goods, resource deposits and worker chains, factions, combat effects and abilities, sandboxed Luau scripts, custom UI panels, campaigns, trails, maps, biomes, language packs, sounds, textures, and `.glb` models, and multiplayer lobbies check and sync gameplay mods automatically. See [MODDING.md](MODDING.md) for the full modding guide.
 
 ## Why does Windows warn about an unrecognised or unsigned app?
 
@@ -57,7 +57,7 @@ SH2 Reforged uses the language of your Steam copy of Stronghold 2. Change Strong
 
 ## How do I report a bug?
 
-As [Getting started](GETTING-STARTED.md#reporting-a-problem) says: press **Ctrl+M** (or click **Report a Bug** in Options), then attach the desktop zip to a [GitHub bug report](https://github.com/YesItsMe00/SH2-Reforged/issues).
+As [Getting started](GETTING-STARTED.md#reporting-a-problem) says: press **Ctrl+M** (or click **Report a Bug** on the **Options → Settings** page), then attach the zip to a [GitHub bug report](https://github.com/YesItsMe00/SH2-Reforged/issues).
 
 ## Is SH2 Reforged affiliated with Firefly Studios?
 

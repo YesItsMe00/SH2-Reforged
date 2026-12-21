@@ -27,7 +27,7 @@ SH2 Reforged is published anonymously, and a Windows code-signing certificate ne
 - **Checking the file:** every release page lists the SHA-256 checksum of the installer and of the zip. In PowerShell, `Get-FileHash` gives the checksum of your download, to compare with the release page's line:
 
   ```powershell
-  Get-FileHash .\SH2-Reforged-1.1.0-setup.exe -Algorithm SHA256
+  Get-FileHash .\SH2-Reforged-1.2.0-setup.exe -Algorithm SHA256
   ```
 
 ## Updating
@@ -40,6 +40,6 @@ Use Windows' uninstaller, or delete the game's folder if you used the zip. The u
 
 ## Reporting a problem
 
-Press **Ctrl+M** in the main menu or during a match, or click **Report a Bug** in Options. A zip lands on your desktop with your note, your computer's details, the game's logs and settings, and this session's marks with their pictures, saves and replays. Your Windows user name and computer name are taken out, and nothing is sent anywhere. Attach the zip to a bug report on [GitHub Issues](https://github.com/YesItsMe00/SH2-Reforged/issues).
+Press **Ctrl+M** in the main menu or during a match, or click **Report a Bug** on the **Options → Settings** page. A zip lands on your Desktop (or your reports folder if the Desktop cannot be written) with your note, your computer's details, the game's logs and settings, and this session's marks with their pictures, saves and replays. Your Windows user name and computer name are taken out, and nothing is sent anywhere. Attach the zip to a bug report on [GitHub Issues](https://github.com/YesItsMe00/SH2-Reforged/issues).
 
 Questions and answers: [FAQ](FAQ.md).
