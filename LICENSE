@@ -1,14 +1,25 @@
 SH2 Reforged's own code and art
 ===============================
 
-SH2 Reforged is free. SH2 Reforged's own code and art are all rights reserved by the SH2 Reforged authors.
-Please share SH2 Reforged by linking to its official release page rather than re-hosting or redistributing the installer or
-archive files.
+SH2 Reforged is free. Its own code and art are all rights reserved by the SH2 Reforged authors.
 
-SH2 Reforged is provided as is, without warranty of any kind, to the extent allowed by law.
+You may download, install and play it, make and share mods for it, and share pictures, videos, streams and links to its
+official page: https://github.com/YesItsMe00/SH2-Reforged
+
+Without our written permission you may not:
+
+- upload, host or pass on the installer or the archive, changed or unchanged;
+- change the game or its installer, or share a changed copy;
+- remove or get around its check for Stronghold 2: Steam Edition;
+- change its name or branding, or present it as your own work.
+
+Mods made with the game's own mod support are not a change to the game in this sense, and belong to those who made them.
+
+SH2 Reforged is provided as is, without warranty of any kind, to the extent allowed by law. Nothing here takes away a right
+the law gives you.
 
 Work by others that this build includes (fonts, decoders, libraries and the like) keeps its own licence: see THIRD-PARTY.md
-and the other licence files in this folder.
+and the other licence files in this folder. Nothing here restricts what those licences allow for their own files.
 
 SH2 Reforged holds nothing of Stronghold 2: it reads the game's files from your own installed copy of Stronghold 2 without
 changing them. Stronghold 2 is a trademark of Firefly Studios; SH2 Reforged is an unofficial fan project and is not
