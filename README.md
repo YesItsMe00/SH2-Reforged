@@ -10,7 +10,7 @@ Stronghold 2, rebuilt from the ground up for today's PCs.
 
 Free. Requires your own legal copy of [Stronghold 2: Steam Edition](https://store.steampowered.com/app/40960/) (v1.5) installed on Windows 10/11.
 
-<picture><source media="(max-width: 700px)" srcset="Docs/Media/notice-phone.png"><img src="Docs/Media/notice.png" width="948" alt="Caution. This page is the only official home of SH2 Reforged. Please do not upload the game anywhere else, change its name or branding, or present it as your own work. Sharing the link to this page is always welcome. A copy from anywhere else may have been changed, and we cannot help with it."></picture>
+<picture><source media="(prefers-color-scheme: light) and (max-width: 700px)" srcset="Docs/Media/notice-phone-light.png"><source media="(prefers-color-scheme: light)" srcset="Docs/Media/notice-light.png"><source media="(max-width: 700px)" srcset="Docs/Media/notice-phone.png"><img src="Docs/Media/notice.png" width="948" alt="Caution. This page is the only official home of SH2 Reforged. Please do not upload the game anywhere else, change its name or branding, or present it as your own work. Sharing the link to this page is always welcome. A copy from anywhere else may have been changed, and we cannot help with it."></picture>
 
 Mods, custom factions, maps, and translations are welcome: see the **[Modding Guide](Docs/MODDING.md)** to build and share your own.
 
