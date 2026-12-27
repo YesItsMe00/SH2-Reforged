@@ -20,6 +20,10 @@ Mods, custom factions, maps, and translations are welcome: see the **[Modding Gu
 
 </div>
 
+> [!IMPORTANT]
+> **Online multiplayer on v1.2.0 and earlier has been retired for security reasons as we prepare for the v1.3.0 release.**
+> Online play returns with **v1.3.0**, a major update arriving shortly with Living World seasons and weather, rebuilt 3D foliage and crops, faster rendering, a friendlier Map Editor, and Modding 2.0. Stay tuned for the 4K teaser!
+
 ## Screenshots
 
 New since 2005, pictured in version 1.2.0.
