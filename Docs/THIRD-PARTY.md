@@ -17,6 +17,7 @@ SH2 Reforged's own code and art are provided under the terms in [LICENSE](../LIC
 | Oklab colour space conversion constants, by Björn Ottosson | Public domain / MIT | bottosson.github.io/posts/oklab |
 | Bink video's fixed tables (Huffman codes, coefficient order, run-fill orders, dequantisation), © 2009 Konstantin Shishkov (read at start from `SH2 Reforged_Data\StreamingAssets\SH2Reforged\bink-tables.bin`; source and standalone Python builder shipped in `Licences/bink-tables.py`) | GNU Lesser General Public License 2.1 or later (`Licences/LGPL-2.1.txt`) | FFmpeg's `libavcodec/binkdata.h` (ffmpeg.org) |
 | Luau scripting language, © 2019–2026 Roblox Corporation and Luau contributors, hardened for sandboxed mod scripting | MIT (`Licences/Luau-MIT.txt`) | Luau (github.com/luau-lang/luau), tag `0.751` (commit `658989e`) |
+| Microsoft Visual C++ 2015–2022 runtime, © Microsoft Corporation (`vcruntime140.dll`, `vcruntime140_1.dll`, `msvcp140.dll`), beside the game | Microsoft's redistributable terms for Visual Studio 2022 | visualstudio.microsoft.com/license-terms |
 
 ## Techniques credited
 

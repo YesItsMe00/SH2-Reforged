@@ -27,7 +27,7 @@ SH2 Reforged is published anonymously, and a Windows code-signing certificate ne
 - **Checking the file:** every release page lists the SHA-256 checksum of the installer and of the zip. In PowerShell, `Get-FileHash` gives the checksum of your download, to compare with the release page's line:
 
   ```powershell
-  Get-FileHash .\SH2-Reforged-1.2.0-setup.exe -Algorithm SHA256
+  Get-FileHash .\SH2-Reforged-1.3.0-setup.exe -Algorithm SHA256
   ```
 
 ## Updating
@@ -37,6 +37,10 @@ Run a newer release's installer over your install, or unpack a newer zip. Your s
 ## Uninstalling
 
 Use Windows' uninstaller, or delete the game's folder if you used the zip. The uninstaller asks whether to remove the cache; your saves and settings stay either way.
+
+## If the game will not start
+
+The game carries the runtime it needs, so a clean Windows is enough. If it does not start, or says "Failed to initialize", it is almost always an antivirus that removed one of the game's files, or a download that did not finish or was altered: download it again from our GitHub release page, check it against its `SH2-Reforged-<version>-SHA256.txt`, and restore and allow anything your antivirus quarantined inside the game folder or its `SH2 Reforged_Data` folder. A copy from anywhere other than our GitHub downloads may have missing or altered files.
 
 ## Reporting a problem
 
