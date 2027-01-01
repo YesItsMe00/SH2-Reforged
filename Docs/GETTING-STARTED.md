@@ -24,6 +24,7 @@ SH2 Reforged is published anonymously, and a Windows code-signing certificate ne
 
 - **Windows Defender SmartScreen ("Windows protected your PC"):** click **More info**, then **Run anyway**.
 - **Windows 11 Smart App Control:** when it is **On**, Windows may block an unsigned program it does not yet trust, and then offers no way to allow it. We never ask you to turn it off: whether you change Windows' security settings is your own choice.
+- **Want to check the file first?** See the [VirusTotal scan of the 1.3.0 installer](https://www.virustotal.com/gui/file/8d442363c63ff8466e75d8479209b1a789fa7a661def0b394fc45e3007bf9719). One of 54 scanners, Arctic Wolf, calls it "Unsafe". It names no virus: it scores files by itself, and new unsigned programs often score badly. All the others find nothing.
 - **Checking the file:** every release page lists the SHA-256 checksum of the installer and of the zip. In PowerShell, `Get-FileHash` gives the checksum of your download, to compare with the release page's line:
 
   ```powershell
